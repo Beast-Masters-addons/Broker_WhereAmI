@@ -22,10 +22,18 @@ jobs:
       matrix:
         game_version: [ 'classic', 'bcc', 'mists', 'retail', 'forever' ]
 
+    needs:
+      - translations
+
     steps:
       - uses: actions/checkout@v7
         with:
           submodules: true
+
+      - uses: actions/download-artifact@v7
+        with:
+          name: WhereAmI-locale-${{ github.head_ref || github.ref_name }}
+          path: ${{ github.workspace }}/locale
 
       - name: Install and run Luacheck
         uses: nebularg/actions-luacheck@v1
