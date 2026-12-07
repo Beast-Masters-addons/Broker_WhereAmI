@@ -1,0 +1,187 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Anders Birkenes <datagutten@datagutten.net>\n"
+"Language-Team: German <https://weblate.quadduo.net/projects/Broker_WhereAmI/"
+"Broker_WhereAmI/de/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-07 16:59+0000\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+#: addon\OptionTable.lua:36
+msgid "A LDB plugin that shows where you are and where you should go"
+msgstr "Ein LDB-Plugin, das anzeigt, wo Sie stehen und wohin Sie gehen sollten"
+
+#: addon\OptionTable.lua:47
+msgid "Show main zone name"
+msgstr "Name der Hauptzone anzeigen"
+
+#: addon\OptionTable.lua:48
+msgid "Enable to show the main zone name"
+msgstr "Aktivieren Sie diese Option, um den Namen der Hauptzone anzuzeigen"
+
+#: addon\OptionTable.lua:54
+msgid "Show sub zone name"
+msgstr "Name der Unterzone anzeigen"
+
+#: addon\OptionTable.lua:55
+msgid "Enable to show the sub zone name"
+msgstr "Aktivieren Sie diese Option, um den Namen der Unterzone anzuzeigen"
+
+#: addon\OptionTable.lua:60
+msgid "Show coordinates"
+msgstr "Koordinaten anzeigen"
+
+#: addon\OptionTable.lua:61
+msgid "Enable to show coordinates"
+msgstr "Aktivieren zum Anzeigen von Koordinaten"
+
+#: addon\OptionTable.lua:66
+msgid "Coordinate decimals"
+msgstr "Dezimalgenauigkeit der Koordinaten"
+
+#: addon\OptionTable.lua:67
+msgid "Set the number of visible decimals on the coordinates"
+msgstr "Festlegen der Anzahl der sichtbaren Dezimalstellen"
+
+#: addon\OptionTable.lua:77
+msgid "Show zone level range"
+msgstr "Zonenebene anzeigen"
+
+#: addon\OptionTable.lua:78
+msgid "Enable to show the zone level range"
+msgstr "Aktivieren Sie diese Option, um die Zonenebene anzuzeigen"
+
+#: addon\OptionTable.lua:84
+msgid "Hide location above minimap."
+msgstr "Standort über der Minikarte verbergen."
+
+#: addon\OptionTable.lua:85
+msgid "Enable to show the text displayed above the minimap"
+msgstr ""
+"Aktivieren Sie diese Option, um den über der Minikarte angezeigten Text "
+"anzuzeigen"
+
+#: addon\OptionTable.lua:91
+msgid "Tooltip"
+msgstr "Tooltip"
+
+#: addon\OptionTable.lua:97
+msgid "Show recommended zones and instances"
+msgstr "Empfohlene Zonen/Instanzen anzeigen"
+
+#: addon\OptionTable.lua:98
+msgid "Enable to show the recommended zones and instances"
+msgstr ""
+"Aktivieren Sie diese Option, um die empfohlenen Zonen/Instanzen anzuzeigen"
+
+#: addon\OptionTable.lua:104
+msgid "Show Atlas on Ctrl+Click"
+msgstr "Atlas bei Strg+Klick anzeigen"
+
+#: addon\OptionTable.lua:105
+msgid "Enable to show Atlas instead of default map when Control Clicking"
+msgstr ""
+"Aktivieren Sie diese Option, um Atlas anstelle der Standardkarte anzuzeigen, "
+"wenn Sie bei gedrückter Strg-Taste klicken"
+
+#: addon\OptionTable.lua:114
+msgid "Show UiMapID"
+msgstr "UiMapID anzeigen"
+
+#: addon\OptionTable.lua:115
+msgid "Enable to show UiMapID in tooltip"
+msgstr "Aktivieren Sie diese Option, um UiMapID im Tooltip anzuzeigen"
+
+#: addon\text.lua:66
+msgid "Friendly"
+msgstr "Freundlich"
+
+#: addon\text.lua:68
+msgid "Hostile"
+msgstr "Feindlich"
+
+#: addon\text.lua:70
+msgid "Contested"
+msgstr "Umkämpftes"
+
+#: addon\text.lua:72
+msgid "Instance"
+msgstr "Instanz"
+
+#: addon\text.lua:74
+msgid "Sanctuary"
+msgstr "Sicheres Gebiet"
+
+#: addon\text.lua:76
+msgid "Arena"
+msgstr "Arena"
+
+#: addon\text.lua:78
+msgid "Combat"
+msgstr "Kampf"
+
+#: addon\tooltip.lua:68
+msgid "|cffeda55fClick|r to open map"
+msgstr "|cffeda55fKlick|r um die Karte zu öffnen"
+
+#: addon\tooltip.lua:70
+msgid "|cffeda55fRight-Click|r to open the options menu"
+msgstr "|cffeda55fRechtsklick|r, um das Optionsmenü zu öffnen"
+
+#: addon\tooltip.lua:72
+msgid "|cffeda55fShift-Click|r to insert position into chat edit box"
+msgstr ""
+"|cffeda55fUmschalt-Klick|r zum Einfügen der Position in das Chat-"
+"Bearbeitungsfeld"
+
+#: addon\tooltip.lua:75
+msgid "|cffeda55fClick on recommended item|r to see walk path to it"
+msgstr ""
+"|cffeda55fKlicken Sie auf den empfohlenen Artikel|r, um den Weg dorthin zu "
+"sehen"
+
+#: addon\tooltip.lua:79
+msgid "|cffeda55fCtrl-Click|r to open Atlas"
+msgstr "|cffeda55fStrg-Klick|r um Atlas zu öffnen"
+
+#: addon\tooltip.lua:121
+msgid "Subzone"
+msgstr "Unterzone"
+
+#: addon\tooltip.lua:131
+msgid "Coordinates"
+msgstr "Koordinaten"
+
+#: addon\tooltip.lua:153
+msgid "Battle Pet levels"
+msgstr "Kampfhaustier"
+
+#: addon\tooltip.lua:170
+msgid "Walk path from %s to %s"
+msgstr "Wanderweg von %s nach %s"
+
+#: addon\tooltip.lua:184
+msgid "No path found."
+msgstr "Kein Pfad gefunden."
+
+#: addon\tooltip.lua:195
+msgid "%d-man"
+msgstr ""
+
+#: addon\tooltip.lua:208
+msgid "Recommended zones"
+msgstr "Empfohlene Zonen"
+
+#: addon\tooltip.lua:230
+msgid "Recommended instances"
+msgstr "Empfohlene Instanzen"
+
+#: addon\tooltip.lua:251
+msgid "Instances"
+msgstr "Instanzen"
