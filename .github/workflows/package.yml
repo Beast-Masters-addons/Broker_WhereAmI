@@ -140,6 +140,31 @@ jobs:
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
 
+  translations:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 'Checkout translation tools'
+        uses: actions/checkout@v7
+        with:
+          repository: 'Beast-Masters-addons/wowlate'
+
+      - name: 'Checkout addon'
+        uses: actions/checkout@v7
+        with:
+          path: 'addon'
+
+      - name: Convert translations
+        run: |
+          pip install poetry
+          poetry update
+          poetry run python po_to_ace.py ${{ github.workspace }}/addon/locale-po
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: WhereAmI-locale-${{ github.head_ref || github.ref_name }}
+          path: |
+            ${{ github.workspace }}/addon/locale
+
   build:
     runs-on: ubuntu-latest
     strategy:
@@ -149,6 +174,7 @@ jobs:
 
     needs:
       - test
+      - translations
 
     env:
       CF_API_KEY: ${{ secrets.CF_API_KEY }}
@@ -162,6 +188,14 @@ jobs:
       - uses: actions/checkout@v7
         with:
           submodules: true
+
+      - uses: actions/download-artifact@v7
+        with:
+          name: WhereAmI-locale-${{ github.head_ref || github.ref_name }}
+          path: ${{ github.workspace }}/locale
+
+      - name: Git add locale
+        run: git add -f locale
 
       - name: Build YAML and move toc
         run: |

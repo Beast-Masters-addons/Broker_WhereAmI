@@ -3,6 +3,7 @@
 libs
 luacov.*.out
 wow-ui-source
+locale
 resolved.toc
 /Broker_WhereAmI.toc
 /.pkgmeta
