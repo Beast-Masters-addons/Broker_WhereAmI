@@ -1,0 +1,172 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: addon\OptionTable.lua:36
+msgid "A LDB plugin that shows where you are and where you should go"
+msgstr "A LDB plugin that shows where you are and where you should go"
+
+#: addon\OptionTable.lua:47
+msgid "Show main zone name"
+msgstr "Show main zone name"
+
+#: addon\OptionTable.lua:48
+msgid "Enable to show the main zone name"
+msgstr "Enable to show the main zone name"
+
+#: addon\OptionTable.lua:54
+msgid "Show sub zone name"
+msgstr "Show sub zone name"
+
+#: addon\OptionTable.lua:55
+msgid "Enable to show the sub zone name"
+msgstr "Enable to show the sub zone name"
+
+#: addon\OptionTable.lua:60
+msgid "Show coordinates"
+msgstr "Show coordinates"
+
+#: addon\OptionTable.lua:61
+msgid "Enable to show coordinates"
+msgstr "Enable to show coordinates"
+
+#: addon\OptionTable.lua:66
+msgid "Coordinate decimals"
+msgstr "Coordinate decimals"
+
+#: addon\OptionTable.lua:67
+msgid "Set the number of visible decimals on the coordinates"
+msgstr "Set the number of visible decimals on the coordinates"
+
+#: addon\OptionTable.lua:77
+msgid "Show zone level range"
+msgstr "Show zone level range"
+
+#: addon\OptionTable.lua:78
+msgid "Enable to show the zone level range"
+msgstr "Enable to show the zone level range"
+
+#: addon\OptionTable.lua:84
+msgid "Hide location above minimap."
+msgstr "Hide location above minimap."
+
+#: addon\OptionTable.lua:85
+msgid "Enable to show the text displayed above the minimap"
+msgstr "Enable to show the text displayed above the minimap"
+
+#: addon\OptionTable.lua:91
+msgid "Tooltip"
+msgstr "Tooltip"
+
+#: addon\OptionTable.lua:97
+msgid "Show recommended zones and instances"
+msgstr "Show recommended zones and instances"
+
+#: addon\OptionTable.lua:98
+msgid "Enable to show the recommended zones and instances"
+msgstr "Enable to show the recommended zones and instances"
+
+#: addon\OptionTable.lua:104
+msgid "Show Atlas on Ctrl+Click"
+msgstr "Show Atlas on Ctrl+Click"
+
+#: addon\OptionTable.lua:105
+msgid "Enable to show Atlas instead of default map when Control Clicking"
+msgstr "Enable to show Atlas instead of default map when Control Clicking"
+
+#: addon\OptionTable.lua:114
+msgid "Show UiMapID"
+msgstr "Show UiMapID"
+
+#: addon\OptionTable.lua:115
+msgid "Enable to show UiMapID in tooltip"
+msgstr "Enable to show UiMapID in tooltip"
+
+#: addon\text.lua:66
+msgid "Friendly"
+msgstr "Friendly"
+
+#: addon\text.lua:68
+msgid "Hostile"
+msgstr "Hostile"
+
+#: addon\text.lua:70
+msgid "Contested"
+msgstr "Contested"
+
+#: addon\text.lua:72
+msgid "Instance"
+msgstr "Instance"
+
+#: addon\text.lua:74
+msgid "Sanctuary"
+msgstr "Sanctuary"
+
+#: addon\text.lua:76
+msgid "Arena"
+msgstr "Arena"
+
+#: addon\text.lua:78
+msgid "Combat"
+msgstr "Combat"
+
+#: addon\tooltip.lua:68
+msgid "|cffeda55fClick|r to open map"
+msgstr "|cffeda55fClick|r to open map"
+
+#: addon\tooltip.lua:70
+msgid "|cffeda55fRight-Click|r to open the options menu"
+msgstr "|cffeda55fRight-Click|r to open the options menu"
+
+#: addon\tooltip.lua:72
+msgid "|cffeda55fShift-Click|r to insert position into chat edit box"
+msgstr "|cffeda55fShift-Click|r to insert position into chat edit box"
+
+#: addon\tooltip.lua:75
+msgid "|cffeda55fClick on recommended item|r to see walk path to it"
+msgstr "|cffeda55fClick on recommended item|r to see walk path to it"
+
+#: addon\tooltip.lua:79
+msgid "|cffeda55fCtrl-Click|r to open Atlas"
+msgstr "|cffeda55fCtrl-Click|r to open Atlas"
+
+#: addon\tooltip.lua:121
+msgid "Subzone"
+msgstr "Subzone"
+
+#: addon\tooltip.lua:131
+msgid "Coordinates"
+msgstr "Coordinates"
+
+#: addon\tooltip.lua:153
+msgid "Battle Pet levels"
+msgstr "Battle Pet levels"
+
+#: addon\tooltip.lua:170
+msgid "Walk path from %s to %s"
+msgstr "Walk path from %s to %s"
+
+#: addon\tooltip.lua:184
+msgid "No path found."
+msgstr "No path found."
+
+#: addon\tooltip.lua:195
+msgid "%d-man"
+msgstr "%d-man"
+
+#: addon\tooltip.lua:208
+msgid "Recommended zones"
+msgstr "Recommended zones"
+
+#: addon\tooltip.lua:230
+msgid "Recommended instances"
+msgstr "Recommended instances"
+
+#: addon\tooltip.lua:251
+msgid "Instances"
+msgstr "Instances"
